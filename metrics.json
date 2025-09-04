@@ -1,0 +1,12 @@
+{
+  "accuracy": 1.0,
+  "precision_spam": 1.0,
+  "recall_spam": 1.0,
+  "f1_spam": 1.0,
+  "n_train": 39,
+  "n_test": 10,
+  "classes": [
+    "non-spam",
+    "spam"
+  ]
+}
